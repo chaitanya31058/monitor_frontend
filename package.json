@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://chaitanya31058.github.io/monitor_frontend",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
